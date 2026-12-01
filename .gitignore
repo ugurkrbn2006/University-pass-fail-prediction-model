@@ -1,0 +1,6 @@
+# Ham studentVle.csv 454 MB: GitHub'ın 100 MB sınırını aşar, repoya konmaz (README'de indirme linki var)
+data/raw/studentVle.csv
+tmp_extract/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
